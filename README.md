@@ -6,7 +6,10 @@ A Hindi-language first-person horror walking-sim set in a haunted Indian haveli.
 
 ## 🎮 Play
 
-**Live demo:** https://rxt1k.github.io/Backrooms-bahu-3d/
+**Live :** https://backroomsbahu.netlify.app/
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/52d914a9-5d5b-4bbd-92f4-7ab356cd4f7a" />
+
 
 > ⚠️ **Status:** The UI shell, menu, HUD, boot screen, and touch controls are complete. The 3D game module and the ghost model asset are still being integrated. Until then the game will show a loading screen and time out.
 
